@@ -1,0 +1,21 @@
+﻿file,kondisi,jumlah_objek,keterangan
+ideal_01.jpeg,ideal,5,Segitiga Merah: 1; Persegi Panjang Hijau: 1; Persegi Biru: 1; Lingkaran Kuning: 1; Segi Lima Ungu: 1; Pencahayaan terang dan merata; latar HVS putih; objek tidak saling menempel
+ideal_02.jpeg,ideal,8,Segitiga Merah: 2; Persegi Panjang Hijau: 1; Persegi Biru: 2; Lingkaran Kuning: 2; Segi Lima Ungu: 1; Pencahayaan terang dan merata; latar HVS putih; objek tidak saling menempel
+ideal_03.jpeg,ideal,6,Segitiga Merah: 1; Persegi Panjang Hijau: 1; Persegi Biru: 1; Lingkaran Kuning: 2; Segi Lima Ungu: 1; Pencahayaan terang dan merata; latar HVS putih; objek tidak saling menempel
+ideal_04.jpeg,ideal,7,Segitiga Merah: 1; Persegi Panjang Hijau: 1; Persegi Biru: 2; Lingkaran Kuning: 2; Segi Lima Ungu: 1; Pencahayaan terang dan merata; latar HVS putih; objek tidak saling menempel
+ideal_05.jpeg,ideal,9,Segitiga Merah: 2; Persegi Panjang Hijau: 2; Persegi Biru: 2; Lingkaran Kuning: 2; Segi Lima Ungu: 1; Pencahayaan terang dan merata; latar HVS putih; objek tidak saling menempel
+ideal_06.jpeg,ideal,8,Segitiga Merah: 2; Persegi Panjang Hijau: 1; Persegi Biru: 2; Lingkaran Kuning: 2; Segi Lima Ungu: 1; Pencahayaan terang dan merata; latar HVS putih; objek tidak saling menempel
+ideal_07.jpeg,ideal,9,Segitiga Merah: 2; Persegi Panjang Hijau: 1; Persegi Biru: 2; Lingkaran Kuning: 2; Segi Lima Ungu: 2; Pencahayaan terang dan merata; latar HVS putih; objek tidak saling menempel
+ideal_08.jpeg,ideal,10,Segitiga Merah: 2; Persegi Panjang Hijau: 2; Persegi Biru: 2; Lingkaran Kuning: 2; Segi Lima Ungu: 2; Pencahayaan terang dan merata; latar HVS putih; objek tidak saling menempel
+cahaya_01.png,cahaya,6,Segitiga Merah: 1; Persegi Panjang Hijau: 1; Persegi Biru: 1; Lingkaran Kuning: 2; Segi Lima Ungu: 1; Variasi pencahayaan; detail kondisi cahaya perlu dicocokkan dengan foto asli
+cahaya_02.png,cahaya,8,Segitiga Merah: 2; Persegi Panjang Hijau: 1; Persegi Biru: 2; Lingkaran Kuning: 2; Segi Lima Ungu: 1; Pencahayaan ruangan redup
+cahaya_03.png,cahaya,8,Segitiga Merah: 2; Persegi Panjang Hijau: 2; Persegi Biru: 1; Lingkaran Kuning: 1; Segi Lima Ungu: 2; Cahaya alami dari jendela
+cahaya_04.jpeg,cahaya,7,Segitiga Merah: 1; Persegi Panjang Hijau: 1; Persegi Biru: 1; Lingkaran Kuning: 2; Segi Lima Ungu: 2; Cahaya dari samping dengan bayangan
+sudut_01.jpeg,sudut,8,Segitiga Merah: 2; Persegi Panjang Hijau: 1; Persegi Biru: 2; Lingkaran Kuning: 1; Segi Lima Ungu: 2; Beberapa objek diputar; kamera dari atas
+sudut_02.jpeg,sudut,8,Segitiga Merah: 2; Persegi Panjang Hijau: 1; Persegi Biru: 2; Lingkaran Kuning: 1; Segi Lima Ungu: 2; Susunan objek digeser; kamera dari atas
+sudut_03.jpeg,sudut,8,Segitiga Merah: 2; Persegi Panjang Hijau: 1; Persegi Biru: 2; Lingkaran Kuning: 1; Segi Lima Ungu: 2; Kamera sedikit dimiringkan
+sudut_04.jpeg,sudut,8,Segitiga Merah: 2; Persegi Panjang Hijau: 1; Persegi Biru: 2; Lingkaran Kuning: 1; Segi Lima Ungu: 2; Kombinasi objek diputar dan kamera miring
+sulit_01.jpeg,sulit,8,Segitiga Merah: 2; Persegi Panjang Hijau: 1; Persegi Biru: 2; Lingkaran Kuning: 1; Segi Lima Ungu: 2; Latar belakang selimut bermotif/bertekstur
+sulit_02.jpeg,sulit,8,Segitiga Merah: 2; Persegi Panjang Hijau: 1; Persegi Biru: 2; Lingkaran Kuning: 1; Segi Lima Ungu: 2; Beberapa objek saling bersentuhan; alas HVS putih
+sulit_03.jpeg,sulit,8,Segitiga Merah: 2; Persegi Panjang Hijau: 1; Persegi Biru: 2; Lingkaran Kuning: 1; Segi Lima Ungu: 2; Sebagian objek tertutup benda lain
+sulit_04.jpeg,sulit,8,Segitiga Merah: 2; Persegi Panjang Hijau: 1; Persegi Biru: 2; Lingkaran Kuning: 1; Segi Lima Ungu: 2; Latar selimut; objek bersentuhan dan/atau sebagian tertutup
