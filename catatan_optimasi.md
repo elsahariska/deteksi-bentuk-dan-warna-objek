@@ -490,3 +490,64 @@ tetapi kedua persegi biru masih salah dikenali
 sebagai segi lima.
 
 Diperlukan evaluasi geometri kontur lebih lanjut.
+
+
+
+---
+
+# PENGUJIAN REGRESI AKHIR
+
+## 1. Tujuan Pengujian
+
+Setelah dilakukan beberapa percobaan dan perbaikan pada pipeline, dilakukan pengujian ulang terhadap seluruh dataset. Pengujian ini bertujuan untuk memastikan bahwa perubahan pada program tidak menimbulkan kesalahan pada gambar yang sebelumnya sudah berhasil dideteksi.
+
+## 2. Dataset Pengujian
+
+Pengujian akhir menggunakan 20 gambar yang dibagi menjadi empat kelompok, yaitu ideal, cahaya, sudut, dan sulit.
+
+## 3. Hasil Pengujian
+
+| No. | Nama Gambar | Ground Truth | Hasil Deteksi |
+|---:|---|---:|---:|
+| 1 | ideal_01 | 5 | 5 |
+| 2 | ideal_02 | 8 | 8 |
+| 3 | ideal_03 | 6 | 6 |
+| 4 | ideal_04 | 7 | 7 |
+| 5 | ideal_05 | 9 | 9 |
+| 6 | ideal_06 | 8 | 8 |
+| 7 | ideal_07 | 9 | 9 |
+| 8 | ideal_08 | 10 | 10 |
+| 9 | cahaya_01 | 6 | 6 |
+| 10 | cahaya_02 | 8 | 8 |
+| 11 | cahaya_03 | 8 | 8 |
+| 12 | cahaya_04 | 7 | 7 |
+| 13 | sudut_01 | 8 | 8 |
+| 14 | sudut_02 | 8 | 8 |
+| 15 | sudut_03 | 8 | 8 |
+| 16 | sudut_04 | 8 | 8 |
+| 17 | sulit_01 | 8 | 8 |
+| 18 | sulit_02 | 8 | 8 |
+| 19 | sulit_03 | 8 | 8 |
+| 20 | sulit_04 | 8 | 8 |
+| | **Total** | **155** | **155** |
+
+## 4. Hasil Klasifikasi
+
+Berdasarkan pengujian akhir, jumlah objek pada setiap kategori sesuai dengan Ground Truth.
+
+| Kategori | Jumlah |
+|---|---:|
+| Segitiga merah | 35 |
+| Persegi panjang hijau | 23 |
+| Persegi biru | 35 |
+| Lingkaran kuning | 30 |
+| Segi lima ungu | 32 |
+| **Total** | **155** |
+
+## 5. Kesimpulan
+
+Berdasarkan pengujian ulang terhadap 20 gambar, sistem berhasil mendeteksi seluruh 155 objek sesuai dengan jumlah dan kategori pada Ground Truth.
+
+Hasil ini menunjukkan bahwa perbaikan yang dilakukan pada pipeline telah menghasilkan deteksi yang sesuai pada seluruh gambar dalam dataset pengujian.
+
+Pengujian ini merupakan pengujian regresi menggunakan pipeline terbaru dan bukan perbandingan langsung antara seluruh versi pipeline.
